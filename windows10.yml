@@ -3,10 +3,10 @@
 # Si no sigues a https://github.com/jephersonRD, el entorno no se iniciará.
 services:
   windows:
-    image: dockurr/windows
-    container_name: windows
+    image: dockurr/Linux
+    container_name: Linux
     environment:
-      VERSION: "10"
+      VERSION: "debian:bookworm"
       USERNAME: ${WINDOWS_USERNAME}
       PASSWORD: ${WINDOWS_PASSWORD}
       RAM_SIZE: "6G"
